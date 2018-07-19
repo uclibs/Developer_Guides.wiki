@@ -14,7 +14,7 @@
 1. Submit Samvera ICLA
 
 ### Accounts and teams
-* Add to Slack (uc + samvera)
+* Add to Slack (uc-libraries-digital + samvera)
 * Add to GitHub Developer team
 * Create account on Sandbox
 * Add permissions for Google calendars
