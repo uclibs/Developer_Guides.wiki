@@ -10,6 +10,7 @@
 1. Complete and submit UC's IT Use Policy Form
 1. Complete and submit UCL Student Assistant Appointment Form
 1. Student completes UC Flex forms (online)
+1. Verify student shows up in time card system
 1. Student verifies their I9
 1. Submit Samvera ICLA
 
