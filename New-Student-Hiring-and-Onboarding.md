@@ -33,6 +33,7 @@
 * Tour of our GitHub repos
 * Overview of Gitflow and workflow
 * Clone and build Scholar on local laptop
+* Run through Scholar manual test script
 * First day
     * clock in
     * cover breaks
