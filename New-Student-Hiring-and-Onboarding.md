@@ -42,3 +42,7 @@
     * Sign in to accounts (GitHub, etc.)
     * Library tour
 
+### Co-Ops
+* Set goals within first two weeks
+* Mid-semester goals review
+* Evaluation
