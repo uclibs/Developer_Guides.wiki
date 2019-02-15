@@ -42,6 +42,16 @@
     * Sign in to accounts (GitHub, etc.)
     * Library tour
 
+### More topics
+* Samvera stack & design patterns
+* Overriding Hyrax
+* https://samvera.github.io
+* Continuous Integration (Travis, Coveralls, Rubocop)
+* Deployment (Bamboo, server environments)
+* Sidekiq
+* Debugging (byebug, etc.)
+* Testing
+
 ### Co-Ops
 * Set goals within first two weeks
 * Mid-semester goals review
