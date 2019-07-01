@@ -1,3 +1,14 @@
+## Terminology
+* Lambda:
+* Data lake:
+* S3:
+* Glacier:
+* Elastic IP (EIP):
+* EC2:
+* IAM:
+* Virtual Private Cloud (VPC):
+* Cloud Formation:
+
 ## Training
 * Self Paced labs for AWS: https://aws.amazon.com/training/self-paced-labs/
 * 10-minute tutorials: https://aws.amazon.com/getting-started/tutorials/
