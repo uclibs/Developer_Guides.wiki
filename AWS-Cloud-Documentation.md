@@ -1,3 +1,13 @@
+## How-tos
+
+## Storage
+
+## Networking
+
+## Security
+
+## Infrastructure as Code
+
 ## Terminology
 * Lambda:
 * Data lake:
