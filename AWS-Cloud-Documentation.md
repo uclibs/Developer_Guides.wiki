@@ -1,6 +1,10 @@
 ## How-tos
 
+## Compute
+
 ## Storage
+
+## Database
 
 ## Networking
 
@@ -15,8 +19,8 @@
 * S3:
 * Glacier:
 * Elastic IP (EIP):
-* EC2:
-* IAM:
+* Elastic Compute Cloud (EC2):
+* Identity and Access Management (IAM):
 * Virtual Private Cloud (VPC):
 * Cloud Formation:
 * Auto-Scaling:
