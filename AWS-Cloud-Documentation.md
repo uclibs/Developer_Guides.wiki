@@ -9,6 +9,7 @@
 ## Infrastructure as Code
 
 ## Terminology
+* Instance:
 * Lambda:
 * Data lake:
 * S3:
@@ -18,6 +19,8 @@
 * IAM:
 * Virtual Private Cloud (VPC):
 * Cloud Formation:
+* Auto-Scaling:
+* CloudSearch:
 
 ## Training
 * Self Paced labs for AWS: https://aws.amazon.com/training/self-paced-labs/
