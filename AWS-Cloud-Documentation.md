@@ -16,6 +16,7 @@
 
 ## Terminology
 * Instance:
+* Reserved instance:
 * Lambda:
 * Data lake:
 * S3:
