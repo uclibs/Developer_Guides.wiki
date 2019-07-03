@@ -17,14 +17,14 @@
 ## Terminology
 * Instance:
 * Reserved instance:
-* Lambda:
+* Lambda: serverless instances that can replace EC2 instances
 * Data lake:
-* S3:
+* S3: bulk storage
 * Glacier:
 * Elastic IP (EIP):
-* Elastic Compute Cloud (EC2):
+* Elastic Compute Cloud (EC2): a virtual machine
 * Identity and Access Management (IAM):
-* Virtual Private Cloud (VPC):
+* Virtual Private Cloud (VPC): a private network that isolates instances from others
 * Cloud Formation:
 * Auto-Scaling:
 * CloudSearch:
