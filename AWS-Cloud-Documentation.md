@@ -25,7 +25,7 @@
 * **Elastic Compute Cloud (EC2):** a virtual machine
 * Identity and Access Management (IAM):
 * **Virtual Private Cloud (VPC):** a private network that isolates instances from others
-* Cloud Formation:
+* **CloudFormation:** A service for writing or changing templates that create and delete related AWS resources together as a unit.  Used to script the creation of servers, etc.
 * Auto-Scaling:
 * CloudSearch:
 
