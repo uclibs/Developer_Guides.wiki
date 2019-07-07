@@ -37,3 +37,6 @@
 * [AWS Digital Training - fundamentals](https://www.aws.training/LearningLibrary?filters=digital%3A1&filters=language%3A1&filters=classification%3A6&search=&tab=view_all) (aws.training)
 * [AWS qwicklabs - fundamentals](https://www.qwiklabs.com/catalog?keywords=&cloud%5B%5D=AWS&format%5B%5D=any&level%5B%5D=1&level%5B%5D=2&duration%5B%5D=any&price%5B%5D=free&modality%5B%5D=any&language%5B%5D=any) (qwiklabs.com)
 * Workshops from Jason Hoog (schedule as a group)
+
+## Other Resources
+* AWS Digital Preservation Summit ([notes](https://docs.google.com/document/d/1LyvZTQYR1YjX3D7PlnBHmakE5vUrzHjkJxbQdCO1T9Y/edit)) ([slides](https://preservationarchivalsummit2019.splashthat.com/))
