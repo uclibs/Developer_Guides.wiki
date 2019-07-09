@@ -14,6 +14,10 @@
 
 ## Containerization
 
+Resources
+* [The Missing Introduction To Containerization](https://medium.com/faun/the-missing-introduction-to-containerization-de1fbb73efc5)
+* [Container misconceptions](https://blog.bejarano.io/container-misconceptions.html)
+
 ## Terminology
 * **Instance:** a copy of an Amazon Machine Image (AMI) running as a virtual server in the AWS Cloud
 * **Reserved instance:** a pricing option for EC2 instances that discounts the on-demand usage charge for instances that meet the specified parameters. Customers pay for the entire term of the instance, regardless of how they use it.
