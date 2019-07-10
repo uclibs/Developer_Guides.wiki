@@ -33,13 +33,14 @@ Resources
 * Auto-Scaling:
 * CloudSearch:
 
-## Training
+## Training and Edutcation
 * [Self Paced labs for AWS](https://aws.amazon.com/training/self-paced-labs/) (Amazon.com)
 * [10-minute tutorials](https://aws.amazon.com/getting-started/tutorials/) (Amazon.com)
 * [AWS Youtube Channel](https://www.youtube.com/user/AmazonWebServices) (YouTube.com)
 * [AWS training on Lynda.com](https://www.lynda.com/Cloud-Computing-training-tutorials/1385-0.html?category=amazon-web-services_7582) (use your UC Lynda.com login)
 * [AWS Digital Training - fundamentals](https://www.aws.training/LearningLibrary?filters=digital%3A1&filters=language%3A1&filters=classification%3A6&search=&tab=view_all) (aws.training)
 * [AWS qwicklabs - fundamentals](https://www.qwiklabs.com/catalog?keywords=&cloud%5B%5D=AWS&format%5B%5D=any&level%5B%5D=1&level%5B%5D=2&duration%5B%5D=any&price%5B%5D=free&modality%5B%5D=any&language%5B%5D=any) (qwiklabs.com)
+* [AWS Educate](https://aws.amazon.com/education/awseducate/) (free for .edu accounts?)
 * Workshops from Jason Hoog (schedule as a group)
 
 ## Other Resources
