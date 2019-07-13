@@ -1,5 +1,7 @@
 ## How-tos
 
+* [Connecting to Your Linux Instance Using EC2 Instance Connect](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Connect-using-EC2-Instance-Connect.html)
+
 ## Compute
 
 ## Storage
@@ -9,6 +11,9 @@
 ## Networking
 
 ## Security
+
+* [AWS Security Hub](https://aws.amazon.com/security-hub/)
+* [AWS Security Incident Response Guide](https://d1.awsstatic.com/whitepapers/aws_security_incident_response.pdf)
 
 ## Infrastructure as Code
 
