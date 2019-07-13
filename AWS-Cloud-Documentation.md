@@ -39,7 +39,7 @@
 * Auto-Scaling:
 * CloudSearch:
 
-## Training and Edutcation
+## Training and Education
 * [Self Paced labs for AWS](https://aws.amazon.com/training/self-paced-labs/) (Amazon.com)
 * [10-minute tutorials](https://aws.amazon.com/getting-started/tutorials/) (Amazon.com)
 * [AWS Youtube Channel](https://www.youtube.com/user/AmazonWebServices) (YouTube.com)
