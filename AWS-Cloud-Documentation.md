@@ -21,7 +21,6 @@
 
 ## Containerization
 
-Resources
 * [The Missing Introduction To Containerization](https://medium.com/faun/the-missing-introduction-to-containerization-de1fbb73efc5)
 * [Container misconceptions](https://blog.bejarano.io/container-misconceptions.html)
 
