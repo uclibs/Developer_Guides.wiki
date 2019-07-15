@@ -29,8 +29,8 @@
 * **Reserved instance:** a pricing option for EC2 instances that discounts the on-demand usage charge for instances that meet the specified parameters. Customers pay for the entire term of the instance, regardless of how they use it.
 * **Lambda:** serverless instances that can replace EC2 instances
 * Data lake:
-* S3: bulk storage
-* Glacier:
+* S3: Simple Storage Service (bulk storage)
+* Glacier: Storage service optimized for infrequently used data, or "cold data"
 * **Elastic IP (EIP):** a fixed (static) IP address that you have allocated in Amazon EC2 or Amazon VPC and then attached to an instance
 * **Elastic Compute Cloud (EC2):** a virtual machine
 * Identity and Access Management (IAM):
