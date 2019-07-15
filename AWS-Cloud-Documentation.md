@@ -28,16 +28,15 @@
 * **Instance:** a copy of an Amazon Machine Image (AMI) running as a virtual server in the AWS Cloud
 * **Reserved instance:** a pricing option for EC2 instances that discounts the on-demand usage charge for instances that meet the specified parameters. Customers pay for the entire term of the instance, regardless of how they use it.
 * **Lambda:** serverless instances that can replace EC2 instances
-* Data lake:
-* S3: Simple Storage Service (bulk storage)
-* Glacier: Storage service optimized for infrequently used data, or "cold data"
+* **S3:** Simple Storage Service (bulk storage)
+* **Glacier:** Storage service optimized for infrequently used data, or "cold data"
 * **Elastic IP (EIP):** a fixed (static) IP address that you have allocated in Amazon EC2 or Amazon VPC and then attached to an instance
 * **Elastic Compute Cloud (EC2):** a virtual machine
-* Identity and Access Management (IAM):
+* **Identity and Access Management (IAM):**
 * **Virtual Private Cloud (VPC):** a private network that isolates instances from others
 * **CloudFormation:** A service for writing or changing templates that create and delete related AWS resources together as a unit.  Used to script the creation of servers, etc.
-* Auto-Scaling:
-* CloudSearch:
+* **Auto-Scaling:**
+* **CloudSearch:**
 
 ## Training and Education
 * [Self Paced labs for AWS](https://aws.amazon.com/training/self-paced-labs/) (Amazon.com)
