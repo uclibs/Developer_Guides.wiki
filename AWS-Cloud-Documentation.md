@@ -24,8 +24,12 @@
 * [The Missing Introduction To Containerization](https://medium.com/faun/the-missing-introduction-to-containerization-de1fbb73efc5)
 * [Container misconceptions](https://blog.bejarano.io/container-misconceptions.html)
 * [3 tips for container devops in the cloud](https://www.infoworld.com/article/3408358/3-tips-for-container-devops-in-the-cloud.html)
+* [Intro Guide to Dockerfile Best Practices](https://blog.docker.com/2019/07/intro-guide-to-dockerfile-best-practices/)
+* [Kubernetes Deployments: The Ultimate Guide](https://semaphoreci.com/blog/kubernetes-deployment)
+* [Dockerizing Ruby and Rails development](https://evilmartians.com/chronicles/ruby-on-whales-docker-for-ruby-rails-development)
 
 ## Terminology
+
 * **Instance:** a copy of an Amazon Machine Image (AMI) running as a virtual server in the AWS Cloud
 * **Reserved instance:** a pricing option for EC2 instances that discounts the on-demand usage charge for instances that meet the specified parameters. Customers pay for the entire term of the instance, regardless of how they use it.
 * **Lambda:** serverless instances that can replace EC2 instances
@@ -40,6 +44,7 @@
 * **CloudSearch:**
 
 ## Training and Education
+
 * [Self Paced labs for AWS](https://aws.amazon.com/training/self-paced-labs/) (Amazon.com)
 * [10-minute tutorials](https://aws.amazon.com/getting-started/tutorials/) (Amazon.com)
 * [AWS Youtube Channel](https://www.youtube.com/user/AmazonWebServices) (YouTube.com)
@@ -50,4 +55,5 @@
 * Workshops from Jason Hoog (schedule as a group)
 
 ## Other Resources
+
 * AWS Digital Preservation Summit ([notes](https://docs.google.com/document/d/1LyvZTQYR1YjX3D7PlnBHmakE5vUrzHjkJxbQdCO1T9Y/edit)) ([slides](https://preservationarchivalsummit2019.splashthat.com/))
