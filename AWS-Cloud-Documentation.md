@@ -21,6 +21,7 @@
 
 ## Containerization
 
+* [AWS Fargate](https://aws.amazon.com/fargate/)
 * [The Missing Introduction To Containerization](https://medium.com/faun/the-missing-introduction-to-containerization-de1fbb73efc5)
 * [Container misconceptions](https://blog.bejarano.io/container-misconceptions.html)
 * [3 tips for container devops in the cloud](https://www.infoworld.com/article/3408358/3-tips-for-container-devops-in-the-cloud.html)
