@@ -6,6 +6,8 @@
 
 ## Compute
 
+* [Ten Things Serverless Architects Should Know](https://aws.amazon.com/blogs/architecture/ten-things-serverless-architects-should-know/)
+
 ## Storage
 
 ## Database
