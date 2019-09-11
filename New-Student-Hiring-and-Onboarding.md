@@ -1,9 +1,13 @@
 ### Selection
 1. Advertise position(s)
-1. Review applications
+1. Review applications and select candidates to interview
+1. Notify all candidates (interview or not)
+1. Schedule rooms
+1. Prepare internview questions
 1. Conduct interviews
 1. Make decisions
 1. Make offer and get acceptance
+1. Notify the rest of the candidates
 
 ### Forms
 1. Pick a start date
