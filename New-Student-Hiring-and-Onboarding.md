@@ -25,9 +25,10 @@
 * Add permissions for Google calendars
 
 ### Equipment
-* Order and pick up office key
+* Give Bearcat card dock in/out privileges 
 * Prepare laptop (wipe)
 * Prepare desk space
+* Give key to lock up laptop
 
 ### Onboarding
 * Review time clock procedures
@@ -59,4 +60,10 @@
 ### Co-Ops
 * Set goals within first two weeks
 * Mid-semester goals review
-* Evaluation
+* End of semester Evaluation
+
+### Off-Boarding
+* Notify Mary Anne
+* Remove dock privileges
+* Change any common passwords
+* (add more)
