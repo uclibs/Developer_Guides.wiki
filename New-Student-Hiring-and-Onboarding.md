@@ -47,6 +47,7 @@
     * Set up laptop
     * Sign in to accounts (GitHub, etc.)
     * Library tour
+    * Introduce to people
 
 ### More topics
 * Samvera stack & design patterns
