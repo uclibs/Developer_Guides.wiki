@@ -16,6 +16,7 @@
 1. Student completes UC Flex forms (online)
 1. Verify student shows up in time card system
 1. Student verifies their I9
+1. Direct deposit
 1. Submit Samvera ICLA
 
 ### Accounts and teams
