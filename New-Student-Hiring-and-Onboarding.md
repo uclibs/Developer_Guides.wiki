@@ -20,10 +20,10 @@
 1. Submit Samvera ICLA
 
 ### Accounts and teams
-* Add to Slack (uc-libraries-digital + samvera)
+* Add to MS Teams
 * Add to GitHub Developer team
-* Create account on Sandbox
-* Add permissions for Google calendars
+* Add to team Outlook calendar
+* Add to existing calendar events
 
 ### Equipment
 * Give Bearcat card dock in/out privileges 
