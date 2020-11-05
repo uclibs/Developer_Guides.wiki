@@ -28,20 +28,22 @@
 ### Equipment
 * Give Bearcat card dock in/out privileges 
 * Prepare laptop (wipe)
+  * [Install VPN](https://www.uc.edu/about/ucit/services/connectivity-fac-staff/vpn.html)
 * Prepare desk space
 * Give key to lock up laptop
 
 ### Onboarding
 * Review time clock procedures
 * Review student worker policies
-* Review programming tutorials
+* [Review programming tutorials](https://github.com/uclibs/Developer_Guides/blob/master/tutorials.md)
 * Review our Developer Guides
 * Tour of our GitHub repos
 * Overview of Gitflow and workflow
-* Clone and build Scholar on local laptop
-* Run through Scholar manual test script
+* Clone and build a Rails app on local laptop
 * First day
     * clock in
+      * [UCFLex](https://www.ucflex.uc.edu)
+      * [Mobile](https://m.uc.edu/webapps/mobiletimeclock/default.aspx)
     * cover breaks
     * Set a work schedule (add to Gmail calendar)
     * Set up laptop
