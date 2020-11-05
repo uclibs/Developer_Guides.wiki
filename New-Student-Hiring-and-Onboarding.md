@@ -29,6 +29,11 @@
 * Give Bearcat card dock in/out privileges 
 * Prepare laptop (wipe)
   * [Install VPN](https://www.uc.edu/about/ucit/services/connectivity-fac-staff/vpn.html)
+  * [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-365/microsoft-teams/download-app)
+  * Microsoft Office 365: Log into https://mail.uc.edu, Then visit https://portal.office.com/account/?ref=MeControl and click “Install Office”
+  * Favorite web browser.  Safari is installed by default, but you can download and install what you want.
+  * Favorite code editor.  If you don’t have one, GitHub’s Atom editor is good: https://atom.io
+  * [Install xcode, Homebrew, and rvm (do this in the terminal app)](https://github.com/uclibs/Developer_Guides/blob/master/rails_development_setup.md)
 * Prepare desk space
 * Give key to lock up laptop
 
