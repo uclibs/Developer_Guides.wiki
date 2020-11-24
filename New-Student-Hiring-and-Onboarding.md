@@ -45,6 +45,7 @@
 * Tour of our GitHub repos
 * Overview of Gitflow and workflow
 * Clone and build a Rails app on local laptop
+* Notify LTO group
 * First day
     * clock in
       * [UCFLex](https://www.ucflex.uc.edu)
@@ -74,5 +75,7 @@
 ### Off-Boarding
 * Notify Mary Anne
 * Remove dock privileges
+* Remove server accounts
 * Change any common passwords
+* Notify LTO group
 * (add more)
