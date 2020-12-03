@@ -76,6 +76,8 @@
 * Notify Mary Anne
 * Remove dock privileges
 * Remove server accounts
+* Remove from AppDev calendar
+* Remove from Outlook events
 * Change any common passwords
 * Notify LTO group
 * (add more)
