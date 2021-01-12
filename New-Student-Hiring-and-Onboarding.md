@@ -10,32 +10,33 @@
 1. Notify the rest of the candidates
 
 ### Forms
-1. Pick a start date
-1. Complete and submit UC's IT Use Policy Form
-1. Complete and submit UCL Student Assistant Appointment Form
-1. Student completes UC Flex forms (online)
-1. Verify student shows up in time card system
-1. Student verifies their I9
-1. Direct deposit
-1. Submit Samvera ICLA
+
+- [ ] Pick a start date
+- [ ] Complete and submit UC's IT Use Policy Form
+- [ ] Complete and submit UCL Student Assistant Appointment Form
+- [ ] Student completes UC Flex forms (online)
+- [ ] Verify student shows up in time card system
+- [ ] Student verifies their I9
+- [ ] Direct deposit
+- [ ] Submit Samvera ICLA
 
 ### Accounts and teams
-* Add to MS Teams
-* Add to GitHub Developer team
-* Add to team Outlook calendar
-* Add to existing calendar events
+- [ ] Add to MS Teams
+- [ ] Add to GitHub Developer team
+- [ ] Add to team Outlook calendar
+- [ ] Add to existing calendar events
 
 ### Equipment
-* Give Bearcat card dock in/out privileges 
+- [ ] Give Bearcat card dock in/out privileges 
 * Prepare laptop (wipe)
-  * [Install VPN](https://www.uc.edu/about/ucit/services/connectivity-fac-staff/vpn.html)
-  * [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-365/microsoft-teams/download-app)
-  * Microsoft Office 365: Log into https://mail.uc.edu, Then visit https://portal.office.com/account/?ref=MeControl and click “Install Office”
-  * Favorite web browser.  Safari is installed by default, but you can download and install what you want.
-  * Favorite code editor.  If you don’t have one, GitHub’s Atom editor is good: https://atom.io
-  * [Install xcode, Homebrew, and rvm (do this in the terminal app)](https://github.com/uclibs/Developer_Guides/blob/master/rails_development_setup.md)
-* Prepare desk space
-* Give key to lock up laptop
+  - [ ] [Install VPN](https://www.uc.edu/about/ucit/services/connectivity-fac-staff/vpn.html)
+  - [ ] [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-365/microsoft-teams/download-app)
+  - [ ] Microsoft Office 365: Log into https://mail.uc.edu, Then visit https://portal.office.com/account/?ref=MeControl and click “Install Office”
+  - [ ] Favorite web browser.  Safari is installed by default, but you can download and install what you want.
+  - [ ] Favorite code editor.  If you don’t have one, GitHub’s Atom editor is good: https://atom.io
+  - [ ] [Install xcode, Homebrew, and rvm (do this in the terminal app)](https://github.com/uclibs/Developer_Guides/blob/master/rails_development_setup.md)
+- [ ] Prepare desk space
+- [ ] Give key to lock up laptop
 
 ### Onboarding
 * Review time clock procedures
