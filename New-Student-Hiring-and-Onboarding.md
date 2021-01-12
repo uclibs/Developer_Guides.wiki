@@ -39,24 +39,24 @@
 - [ ] Give key to lock up laptop
 
 ### Onboarding
-* Review time clock procedures
-* Review student worker policies
-* [Review programming tutorials](https://github.com/uclibs/Developer_Guides/blob/master/tutorials.md)
-* Review our Developer Guides
-* Tour of our GitHub repos
-* Overview of Gitflow and workflow
-* Clone and build a Rails app on local laptop
-* Notify LTO group
+- [ ] Review time clock procedures
+- [ ] [Review UC student worker handbook](https://www.uc.edu/content/dam/uc/hr/labor_and_employee_relations/policies/student_worker_handbook.pdf)
+- [ ] [Review programming tutorials](https://github.com/uclibs/Developer_Guides/blob/master/tutorials.md)
+- [ ] Review our Developer Guides
+- [ ] Tour of our GitHub repos
+- [ ] Overview of Gitflow and workflow
+- [ ] Clone and build a Rails app on local laptop
+- [ ] Notify Library Technology Office group
 * First day
-    * clock in
+    - [ ] clock in
       * [UCFLex](https://www.ucflex.uc.edu)
       * [Mobile](https://m.uc.edu/webapps/mobiletimeclock/default.aspx)
-    * cover breaks
-    * Set a work schedule (add to Gmail calendar)
-    * Set up laptop
-    * Sign in to accounts (GitHub, etc.)
-    * Library tour
-    * Introduce to people
+    - [ ] cover breaks
+    - [ ] Set a work schedule (add to Outlook calendar)
+    - [ ] Set up laptop
+    - [ ] Sign in to accounts (GitHub, etc.)
+    - [ ] Library tour
+    - [ ] Introduce to people
 
 ### More topics
 * Samvera stack & design patterns
