@@ -81,4 +81,8 @@
 * Remove from Outlook events
 * Change any common passwords
 * Notify LTO group
+* Remove from Teams
+* Remove from GitHub
+* Get their equipment
+* Get their key(s)
 * (add more)
