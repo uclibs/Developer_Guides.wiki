@@ -24,3 +24,33 @@ Security
 database_cleaner
 
 
+update readme
+create changelog
+byebug
+coveralls, simplecov
+rubocop
+rspec, factorybot
+configure CI
+dotenv
+mysql support
+create tests
+authentication/devise
+docker
+organize gemfile (dev, prod)
+error pages
+secret keys
+.ruby-version, .ruby-gemset
+robots.txt
+remove hard coded urls (localhost)
+cron tasks
+capistrano
+accessibility scan
+security scan
+bundle update
+brakeman
+bundle-audit
+github branching
+test prod deploy to test server
+set up service conig (apache, services, etc.)
+email sending
+documentation
