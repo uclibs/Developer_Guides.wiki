@@ -2,12 +2,18 @@
 
 Add .ruby-version and .ruby-gemset files
 
+Code Linter
+* Add rubocop gem and configure (.rubocop.yml & .rubocop_todo.yml)
+
 Debugging
 * Add byebug gem
 
 Security
 * Add brakeman gem
 * Add bundler-audit gem
+
+Authentication (if needed)
+* Add devise gem and configure
 
 Testing
 * Add rspec gems: 
@@ -26,12 +32,6 @@ Testing
 Continuous Integration
 * Set up CircleCI (.circleci/config.yml)
 
-Code Linter
-* Add rubocop gem and configure (.rubocop.yml & .rubocop_todo.yml)
-
-Authentication
-* Add devise gem and configure
-
 ## Needed for production mode
 
 Variables for settings in dev/test/prod
@@ -41,34 +41,45 @@ Database
 * Add the mysql2 gem
 * Set up config/database.yml to work with sqlite and mysql2 (depending on .env variables)
 
+Organize the Gemfile into :development, :test, & :production sections
+
+Create error and 404 pages (public/404.html, 500.html, etc.)
+
 ## Needed for deployment to servers
 
 Deployment
 * Add capistrano gems
-  * capistrano, capistrano-bundler, capistrano-rails, capistrano-rvm
-* rb-readline
-ed25519 bcrypt_pbkdf
+  * capistrano
+  * capistrano-bundler
+  * capistrano-rails
+  * capistrano-rvm
+* Add gems needed for capistrano
+  * ed25519
+  * bcrypt_pbkdf
 
-secret keys
-remove hard coded urls (localhost)
-email sending
+Add rb-readline gem get rails console working
 
+Generate secret key
 
-Chores
-update readme
-create changelog
-organize gemfile (dev, prod)
-error pages
-documentation
+Remove any hard coded urls (localhost, etc.)
 
-before production
-bundle update
-accessibility scan
-security scan
-robots.txt
-cron tasks
-set up service conig (apache, services, etc.)
+Ensure that emails have a default sender and test that emails work (config/environments/production.rb)
 
+Configure or remove the robots.txt file
 
-docker
-github branching
+Set up and install any cron tasks
+
+## Chores before going live
+
+update the README.md
+
+Create a CHANGELOG.md
+
+Create any needed documentation
+
+Do a final bundle update
+
+Request and accessibility scan
+
+Request a security scan
+
