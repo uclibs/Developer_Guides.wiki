@@ -1,9 +1,13 @@
 ## Needed for development
 
-.ruby-version, .ruby-gemset
+Add .ruby-version and .ruby-gemset files
 
 Debugging
 * Add byebug gem
+
+Security
+* Add brakeman gem
+* Add bundler-audit gem
 
 Testing
 * Add rspec gems: 
@@ -19,32 +23,34 @@ Testing
 * add database_cleaner gem
 * Create tests
 
-Security
-* Add brakeman gem
-* Add bundler-audit gem
-
 Continuous Integration
-* Set up Circleci
+* Set up CircleCI (.circleci/config.yml)
 
-Linter
-* rubocop configure
+Code Linter
+* Add rubocop gem and configure (.rubocop.yml & .rubocop_todo.yml)
 
 Authentication
-* devise
+* Add devise gem and configure
 
-Needed for production 
-* Add dotenv-rails
-* capistrano, capistrano-bundler, capistrano-rails, capistrano-rvm
-* mysql2
+## Needed for production mode
+
+Variables for settings in dev/test/prod
+* Add dotenv-rails gem (create .env.development, .env.test, and .env.production.local files as needed)
+
+Database
+* Add the mysql2 gem
+* Set up config/database.yml to work with sqlite and mysql2 (depending on .env variables)
+
+## Needed for deployment to servers
+
+Deployment
+* Add capistrano gems
+  * capistrano, capistrano-bundler, capistrano-rails, capistrano-rvm
 * rb-readline
 ed25519 bcrypt_pbkdf
 
-For deployment
-dotenv
-mysql support
 secret keys
 remove hard coded urls (localhost)
-capistrano
 email sending
 
 
