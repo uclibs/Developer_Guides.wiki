@@ -47,6 +47,8 @@ Create error and 404 pages (public/404.html, 500.html, etc.)
 
 ## Needed for deployment to servers
 
+On the server, set up the various directories, Apache config, and service file for the new app.
+
 #### Deployment
 * Add capistrano gems
   * capistrano
